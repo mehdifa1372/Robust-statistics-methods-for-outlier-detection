@@ -1,6 +1,6 @@
 # Robust statistics methods for outlier detection
 
-This collection contains 338 Python function modules and the ProgressBar class adapted from [FSDA](https://github.com/UniprJRC/FSDA). The methods cover robust estimation, regression, multivariate analysis, clustering, and statistical and general utilities.
+This collection contains 338 Python function modules and the ProgressBar class. The methods cover robust estimation, regression, multivariate analysis, clustering, and statistical and general utilities.
 
 ## Where to start
 
